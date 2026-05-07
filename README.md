@@ -2,6 +2,26 @@
 
 基于 ROS 的智能小车控制系统,集成底盘控制与 OpenCV / YOLOv5 视觉检测。
 
+## 项目演示
+
+<p align="center">
+  <img src="images/sign_recognition.png" alt="标志牌识别图" width="500"/>
+  <br/>
+  <em>标志牌识别效果</em>
+</p>
+
+<p align="center">
+  <img src="images/data_augmentation.png" alt="数据增强图" width="500"/>
+  <br/>
+  <em>数据增强示例</em>
+</p>
+
+<p align="center">
+  <img src="images/trajectory_recognition.png" alt="轨迹巡线图" width="500"/>
+  <br/>
+  <em>轨迹巡线效果</em>
+</p>
+
 ## 项目结构
 
 ```

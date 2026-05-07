@@ -1,0 +1,4 @@
+<launch>
+    <node  pkg="chassis_control" type="chassis" name="chassis" output="screen"/>
+    <node  pkg="opencv_detection" type="new_main.py" name="vision" output="screen"/>    
+</launch>

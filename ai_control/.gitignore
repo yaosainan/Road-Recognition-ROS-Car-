@@ -1,0 +1,53 @@
+# ===== ROS / catkin 编译产物 =====
+build/
+devel/
+install/
+logs/
+*.bag
+
+# ===== CMake 中间产物 =====
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+!src/**/Makefile
+
+# ===== C/C++ 编译产物 =====
+*.o
+*.so
+*.a
+*.out
+*.exe
+a.out
+
+# ===== 神经网络模型与权重(体积大,建议另行分发) =====
+*.engine
+*.wts
+*.weights
+*.pt
+*.pth
+*.onnx
+*.trt
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp
+tmp/

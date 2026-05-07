@@ -78,6 +78,23 @@ roslaunch chassis_control new_car.launch
 YOLOv5 的模型权重文件(`best.wts`、`best.engine`)体积较大,未上传至本仓库。
 请自行训练或单独获取后,放置到 `src/opencv_detection/scripts/2025/` 或 `src/opencv_detection/scripts/shuju/` 目录下。
 
+## 👥 团队与分工
+
+我作为**项目负责人 / 队长**主导开发,与队友协作完成。
+
+### 我的工作 (Lead by [@yaosainan](https://github.com/yaosainan))
+- 🎯 **项目整体规划**与技术路线设计
+- 👁️ **视觉感知模块**:OpenCV 巡线算法实现与调优
+- 🧠 **深度学习模块**:YOLOv5 标志牌检测模型训练、TensorRT 部署
+- 🔧 **底盘控制部分**:控制代码调试、ROS 节点集成
+- ⚡ **代码优化与维护**:性能调优、bug 修复、重构
+
+### 团队成员
+- [@Yisuanna](https://github.com/Yisuanna) - 作为项目成员，负责部分图像识别，yolov5训练模型，小车硬件部分等工作
+- [@队友1（尚未注册github）] - 作为项目成员，主要负责下位机部分的代码，底盘的控制，底盘维护
+
+> 感谢团队成员的协作!
+
 ## 版本
 
 ai_control FULL 3.0
